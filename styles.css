@@ -26,17 +26,17 @@ p {
   padding-left: 15px;
   padding-right: 15px;
 }
-img, .item p, h3 {
+img, p, h3 {
       max-width: 300px;
 }
-img, h3, .item p {
+img, h3, p {
       background-color: rgb(45, 50, 100);
       margin: 10px;
       padding: 10px;
       border: 10px solid rgb(45, 50, 100);
       border-radius: 10px;
 }
-.body {
+body {
       background-color: rgb(230, 180, 100);
       margin: 10px 30px 10px 30px;
       padding: 10px;
