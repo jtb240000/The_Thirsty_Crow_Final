@@ -53,3 +53,7 @@ h3 {
 p, a {
   font-family: Rosario, sans-serif;
 }
+li {
+  margin: 10px;
+  padding: 10px;
+}
