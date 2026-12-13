@@ -44,12 +44,14 @@ h1 {
   font-family: Romanesco, serif;
   text-align: center;
   padding: 10px 0px 0px 0px;
+  font-size: 1.5rem;
 }
 h3 {
   font-family: Rosario, sans-serif;
 }
 p, a {
   font-family: Rosario, sans-serif;
+  font-size: 1rem;
 }
 li {
   margin: 10px;
