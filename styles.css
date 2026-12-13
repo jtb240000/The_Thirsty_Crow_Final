@@ -27,7 +27,7 @@ p {
   padding-right: 15px;
 }
 img, p, h3 {
-      max-width: 300px;
+      max-width: 600px;
 }
 img, h3, a {
       background-color: rgb(255, 255, 250);
@@ -51,7 +51,7 @@ h3 {
 }
 p, a {
   font-family: Rosario, sans-serif;
-  font-size: 2rem;
+  font-size: 1rem;
 }
 li {
   margin: 10px;
